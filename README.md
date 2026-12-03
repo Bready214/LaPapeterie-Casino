@@ -18,11 +18,13 @@
 
 - [Fonctionnalités](#-fonctionnalités)
 - [Installation](#-installation)
-- [Utiliser la caisse](#-utiliser-la-caisse)
+- [Prise en main](#-prise-en-main)
 - [Jetons](#-jetons)
+- [Commandes et configuration](#-commandes-et-configuration)
 - [Données et compatibilité](#-données-et-compatibilité)
 - [Compiler depuis les sources](#-compiler-depuis-les-sources)
-- [La suite La Papeterie](#-mods-de-la-suite--la-papeterie-)
+- [La suite La Papeterie](#-la-suite-la-papeterie)
+- [Crédits et licence](#-crédits-et-licence)
 
 ## ✨ Fonctionnalités
 
@@ -40,7 +42,7 @@
 3. Placez le JAR dans `mods/` sur le serveur **et** les clients.
 4. Installez aussi [MineVegas Casino](https://modrinth.com/mod/minevegas-casino) 1.1.x et [La Papeterie - Économie](https://github.com/Yahiito/LaPapeterie-Economie).
 
-## 🎮 Utiliser la caisse
+## 🎮 Prise en main
 
 1. Fabriquez la caisse : `or / redstone / or`, `planche / coffre / planche`, `planche ×3`.
 2. Posez-la et faites un clic droit dessus : le solde du compte, le liquide et la valeur des jetons portés s’affichent.
@@ -59,6 +61,10 @@
 | Noir | 100 € |
 | Violet | 500 € |
 | Or | 1000 € |
+
+## 💬 Commandes et configuration
+
+Le mod ne déclare aucune commande ni fichier de configuration : les échanges se font à la caisse, en jeu.
 
 ## 💾 Données et compatibilité
 
@@ -81,7 +87,7 @@ Prérequis : **JDK 17**.
 
 Le JAR est généré dans `build/libs/`.
 
-## 🧩 Mods de la suite « La Papeterie »
+## 🧩 La suite La Papeterie
 
 La Papeterie est une suite de mods développée par **Bready**, en collaboration avec **Yahiito**. Les projets restent indépendants : leurs dépendances sont indiquées dans chaque dépôt.
 
@@ -103,6 +109,8 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 | [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
 | [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
-## 📄 Licence
+## 📄 Crédits et licence
+
+Mod développé par **Bready** pour la suite La Papeterie, en complément de MineVegas Casino.
 
 Tous droits réservés.
