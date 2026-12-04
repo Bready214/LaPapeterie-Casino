@@ -9,5 +9,8 @@
   "item.lapapeterie_casino.jeton_100": "Casino chip 100 €",
   "item.lapapeterie_casino.jeton_500": "Casino chip 500 €",
   "item.lapapeterie_casino.jeton_1000": "Casino chip 1000 €",
-  "item.lapapeterie_casino.caisse_casino": "Casino cashier"
+  "item.lapapeterie_casino.caisse_casino": "Casino cashier",
+  "block.lapapeterie_casino.grande_table_blackjack": "Large blackjack table",
+  "block.lapapeterie_casino.grande_table_poker": "Large poker table",
+  "block.lapapeterie_casino.grande_table_roulette": "Large roulette table"
 }

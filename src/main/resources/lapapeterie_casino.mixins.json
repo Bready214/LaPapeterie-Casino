@@ -3,6 +3,6 @@
   "minVersion": "0.8",
   "package": "fr.lapapeterie.casino.mixin",
   "compatibilityLevel": "JAVA_17",
-  "mixins": ["CasinoBetsMixin"],
+  "mixins": ["CasinoBetsMixin", "CasinoExchangeMixin"],
   "injectors": { "defaultRequire": 0 }
 }

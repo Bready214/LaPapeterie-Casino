@@ -134,7 +134,7 @@ dependencies {
 
     // Test en dev uniquement (libs/ n'est pas versionné) : MineVegas Casino + La Papeterie - Économie
     if (file('libs/minevegas-1.1.2.jar').exists()) {
-        runtimeOnly fg.deobf("local:minevegas:1.1.2")
+        implementation fg.deobf("local:minevegas:1.1.2")
         runtimeOnly fg.deobf("local:economie:1.1.0")
     }
 
