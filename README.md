@@ -28,12 +28,39 @@
 
 ## ✨ Fonctionnalités
 
+### 🪙 Jetons et caisse
 - Huit jetons de casino, de **1 €** à **1000 €**, avec leur valeur affichée dans l’infobulle.
-- **Caisse du casino** : un bloc qui échange l’argent contre des jetons, et inversement.
-- Achat de jetons **en liquide** ou **par carte bancaire avec code**.
+- **Caisse du casino** : un bloc qui échange l’argent contre des jetons, et inversement ; elle affiche le solde du compte, le liquide et la valeur des jetons portés.
+- Achat de jetons (jusqu’à 576 d’un coup) **en liquide** ou **par carte bancaire avec code**.
 - Revente de tous ses jetons, versés **sur le compte bancaire** ou rendus **en liquide**.
+- Les paiements et reventes apparaissent dans l’historique bancaire.
+
+### 🎰 Machines MineVegas
 - MineVegas Casino n’accepte plus que les jetons comme mise : minerais, lingots, diamants et émeraudes sont refusés.
-- Les gains des machines sont payés en jetons.
+- Les gains des machines sont calculés en euros et payés avec les plus gros jetons possibles.
+
+### 🃏 Grandes tables
+- Trois grandes tables sur plusieurs blocs (roulette, blackjack, poker), avec croupier, cartes et jetons posés visibles sur le tapis.
+- Les joueurs s’assoient sur un siège de la table et se lèvent avec « Se lever ».
+- La mise de chaque joueur s’affiche sous son pseudo, visible par les autres.
+- Les jetons dus aux joueurs partis ou déconnectés leur sont rendus à leur retour.
+
+### 🔴 Roulette européenne
+- Jusqu’à **8 joueurs** ; 30 s pour miser (moins si tout le monde est prêt).
+- Toutes les mises : plein, cheval, transversale, carré, sixain, douzaine, colonne, chances simples.
+- La roue MineVegas tourne en direct sur la table, avec la bille et une caméra qui suit le lancer.
+- Gains réels payés en jetons (plein 35:1 … simple 1:1).
+
+### ♠️ Blackjack
+- Jusqu’à **4 joueurs** contre le croupier, mises de 1 € à 10 000 €.
+- Sabot de 6 jeux, le croupier reste sur tous les 17, blackjack payé 3:2.
+- Doublement sur les deux premières cartes.
+
+### ♣️ Poker Texas Hold’em
+- No-limit, de **2 à 6 joueurs**, joueur contre joueur : pas de croupier, aucune commission.
+- Cave en jetons, recave, tapis gardé sur la table jusqu’à ce que le joueur se lève.
+- Six niveaux de blinds (1/2 à 500/1000), choisis par le propriétaire de la table entre deux mains.
+- Se coucher, suivre, relancer, tapis ; pots annexes et abattage automatique.
 
 ## 📦 Installation
 
@@ -116,6 +143,7 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 | [La Papeterie - NoCraft](https://github.com/Yahiito/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
 | [La Papeterie - PersoManager](https://github.com/Bready214/LaPapeterie-PersoManager) | Bready | Création et personnalisation du personnage (taille, carrure, tête, couleur, nom RP). |
 | [La Papeterie - Qualité](https://github.com/Yahiito/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
+| [La Papeterie - Temps](https://github.com/Yahiito/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
 | [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
 | [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
