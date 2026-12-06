@@ -97,7 +97,7 @@ Le mod ne déclare aucune commande ni fichier de configuration : les échanges s
 
 - Le mod ne modifie pas le jar de MineVegas : un mixin remplace la règle de mise de `CasinoBets`.
 - L’Économie est appelée par réflexion : sans elle, les jetons existent mais la caisse refuse les échanges.
-- Sans MineVegas, les jetons restent de simples objets.
+- **MineVegas Casino 1.1.x est obligatoire** : Forge refuse de démarrer sans lui (les grandes tables utilisent ses modèles).
 - Les paiements et reventes apparaissent dans l’historique bancaire (« Casino : … »).
 
 ### 🖼️ Qualité des textures
