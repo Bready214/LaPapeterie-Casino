@@ -1,0 +1,6 @@
+{"variants": {
+  "facing=north": {"model": "lapapeterie_casino:block/caisse_casino"},
+  "facing=east": {"model": "lapapeterie_casino:block/caisse_casino", "y": 90},
+  "facing=south": {"model": "lapapeterie_casino:block/caisse_casino", "y": 180},
+  "facing=west": {"model": "lapapeterie_casino:block/caisse_casino", "y": 270}
+}}

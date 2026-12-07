@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "lapapeterie_casino",
+  "version": "${version}",
+  "name": "La Papeterie - Casino",
+  "description": "Jetons de casino et caisse de change pour MineVegas Casino : l'argent de La Papeterie - Economie se convertit en jetons, seuls jetons acceptes comme mise.",
+  "authors": [
+    "Bready"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "fr.lapapeterie.casino.CasinoMod"
+    ],
+    "client": [
+      "fr.lapapeterie.casino.client.ClientSetup"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "roulettecasino": "*"
+  },
+  "mixins": [
+    "lapapeterie_casino.mixins.json"
+  ],
+  "accessWidener": "lapapeterie_casino.accesswidener",
+  "suggests": {
+    "lapapeterie_economie": "*"
+  }
+}
