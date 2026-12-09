@@ -7,7 +7,7 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A)
 ![Forge](https://img.shields.io/badge/Forge-47.x-E04E14)
 ![Java](https://img.shields.io/badge/Java-17-007396)
-![Version](https://img.shields.io/badge/version-1.2.1-6C5CE7)
+![Version](https://img.shields.io/badge/version-1.2.2-6C5CE7)
 ![Licence](https://img.shields.io/badge/licence-All%20Rights%20Reserved-lightgrey)
 
 </div>
@@ -65,7 +65,7 @@
 ## 📦 Installation
 
 1. Préparez **Minecraft 1.20.1 avec Forge 47.x**.
-2. Téléchargez [`lapapeterie_casino-1.2.1.jar`](../../releases/latest) depuis les [Releases](../../releases).
+2. Téléchargez [`lapapeterie_casino-1.2.2.jar`](../../releases/latest) depuis les [Releases](../../releases).
 3. Placez le JAR dans `mods/` sur le serveur **et** les clients.
 4. Installez aussi [MineVegas Casino](https://modrinth.com/mod/minevegas-casino) 1.1.x et [La Papeterie - Économie](https://github.com/Yahiito/LaPapeterie-Economie).
 
